@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inkwell Books | Your Literary Sanctuary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">Inkwell</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#categories">Browse</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="cart-btn">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count">0</span>
+            </button>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <span class="hero-tagline">Welcome to</span>
+            <h1 class="hero-title">Inkwell Books</h1>
+            <p class="hero-subtitle">Where every page turns into an adventure. Discover your next favorite story in our curated collection of literary treasures.</p>
+            <div class="hero-buttons">
+                <a href="#featured" class="btn btn-primary">Explore Collection</a>
+                <a href="#about" class="btn btn-secondary">Our Story</a>
+            </div>
+        </div>
+        <div class="floating-books">
+            <div class="floating-book book-1">📕</div>
+            <div class="floating-book book-2">📗</div>
+            <div class="floating-book book-3">📘</div>
+        </div>
+    </section>
+
+    <section id="featured" class="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Staff Picks</span>
+                <h2 class="section-title">Featured This Week</h2>
+            </div>
+            <div class="books-grid">
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #2d4a3e 0%, #1a2f26 100%);">
+                        <span class="book-emoji">📖</span>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-genre">Literary Fiction</span>
+                        <h3 class="book-title">The Midnight Library</h3>
+                        <p class="book-author">Matt Haig</p>
+                        <div class="book-footer">
+                            <span class="book-price">$16.99</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #8b4d62 0%, #5c2e3e 100%);">
+                        <span class="book-emoji">📚</span>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-genre">Fantasy</span>
+                        <h3 class="book-title">Circe</h3>
+                        <p class="book-author">Madeline Miller</p>
+                        <div class="book-footer">
+                            <span class="book-price">$18.99</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);">
+                        <span class="book-emoji">📓</span>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-genre">Science Fiction</span>
+                        <h3 class="book-title">Project Hail Mary</h3>
+                        <p class="book-author">Andy Weir</p>
+                        <div class="book-footer">
+                            <span class="book-price">$19.99</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="book-card">
+                    <div class="book-cover" style="background: linear-gradient(135deg, #744210 0%, #4a2c0a 100%);">
+                        <span class="book-emoji">📕</span>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-genre">Mystery</span>
+                        <h3 class="book-title">The Silent Patient</h3>
+                        <p class="book-author">Alex Michaelides</p>
+                        <div class="book-footer">
+                            <span class="book-price">$15.99</span>
+                            <button class="add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Discover</span>
+                <h2 class="section-title">Browse by Genre</h2>
+            </div>
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <span class="category-icon">🏰</span>
+                    <h3 class="category-name">Fantasy</h3>
+                    <span class="category-count">234 books</span>
+                </a>
+                <a href="#" class="category-card">
+                    <span class="category-icon">🔍</span>
+                    <h3 class="category-name">Mystery</h3>
+                    <span class="category-count">189 books</span>
+                </a>
+                <a href="#" class="category-card">
+                    <span class="category-icon">💕</span>
+                    <h3 class="category-name">Romance</h3>
+                    <span class="category-count">312 books</span>
+                </a>
+                <a href="#" class="category-card">
+                    <span class="category-icon">🚀</span>
+                    <h3 class="category-name">Sci-Fi</h3>
+                    <span class="category-count">156 books</span>
+                </a>
+                <a href="#" class="category-card">
+                    <span class="category-icon">📜</span>
+                    <h3 class="category-name">History</h3>
+                    <span class="category-count">98 books</span>
+                </a>
+                <a href="#" class="category-card">
+                    <span class="category-icon">🎭</span>
+                    <h3 class="category-name">Drama</h3>
+                    <span class="category-count">145 books</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="quote-banner">
+        <div class="container">
+            <blockquote class="featured-quote">
+                <p>"A reader lives a thousand lives before he dies. The man who never reads lives only one."</p>
+                <cite>— George R.R. Martin</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>📚</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">A Haven for Book Lovers</h2>
+                    <p>Founded in 1987, Inkwell Books has been a cornerstone of our community for over three decades. What started as a small corner shop has blossomed into a beloved literary sanctuary.</p>
+                    <p>We believe that every book has the power to change a life. Our carefully curated collection spans genres and generations, from timeless classics to the latest releases.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">15K+</span>
+                            <span class="stat-label">Books</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">35+</span>
+                            <span class="stat-label">Years</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Readers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Get in Touch</span>
+                    <h2 class="section-title">Visit Us Today</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Address</strong>
+                                <p>123 Literary Lane, Booktown, BK 12345</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>(555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>hello@inkwellbooks.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕐</span>
+                            <div>
+                                <strong>Hours</strong>
+                                <p>Mon-Sat: 9am - 9pm | Sun: 10am - 6pm</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="newsletter">
+                    <h3>Join Our Reading Club</h3>
+                    <p>Subscribe to our newsletter for exclusive offers, new arrivals, and book recommendations.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">📚</span>
+                    <span class="logo-text">Inkwell Books</span>
+                    <p>Your literary sanctuary since 1987.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Shipping Info</a>
+                    <a href="#">Returns</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link">Twitter</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Inkwell Books. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
